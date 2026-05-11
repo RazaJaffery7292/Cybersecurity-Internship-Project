@@ -7,7 +7,12 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "^4.13.3"
+    "bcrypt": "^6.0.0",
+    "express": "^4.13.3",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "validator": "^13.15.35",
+    "winston": "^3.19.0"
   },
   "engines": {
     "node": "4.0.0"
