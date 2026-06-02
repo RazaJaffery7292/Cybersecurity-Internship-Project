@@ -1,1 +1,7 @@
 {"level":"info","message":"Server started on localhost:5000"}
+{"level":"info","message":"Server started on localhost:5000"}
+{"level":"info","message":"Server started on localhost:5000"}
+{"level":"info","message":"Home page accessed"}
+{"level":"info","message":"Home page accessed"}
+{"level":"info","message":"Search route accessed"}
+{"level":"info","message":"CSRF token generated"}
